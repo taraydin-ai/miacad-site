@@ -188,3 +188,5 @@ footer{border-top:1px solid var(--border);padding:34px 0;margin-top:20px}
 .foot-links{display:flex;gap:18px;flex-wrap:wrap}
 .foot-links a{text-decoration:none;color:var(--text-dim)}
 .foot-links a:hover{color:var(--text)}
+.logo-img{width:30px;height:30px;border-radius:8px;object-fit:contain}
+.foot-logo{display:block;margin:0 auto}
