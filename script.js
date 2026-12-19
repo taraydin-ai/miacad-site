@@ -40,3 +40,6 @@
           }
     });
 })();
+
+// Ziyaretci sayaci (Cloudflare Worker: miacad-counter)
+(function(){var U="https://miacad-counter.tar-aydin.workers.dev/";var d=new Date().toISOString().slice(0,10),k="miacad_seen",p="count";try{if(localStorage.getItem(k)!==d){p="hit";localStorage.setItem(k,d);}}catch(e){}fetch(U+p,{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){var f=document.querySelector("footer .foot-row > div");if(!f||typeof j.count!=="number")return;var s=document.createElement("div");s.className="i18n visit-count";s.style.cssText="font-size:13px;color:var(--text-dim)";var n=j.count.toLocaleString("tr-TR");s.innerHTML='<span class="lang-tr">Ziyaretçi: '+n+'</span><span class="lang-en">Visitors: '+n+'</span>';var tr=document.documentElement.lang==="tr";s.querySelector(".lang-tr").hidden=!tr;s.querySelector(".lang-en").hidden=tr;f.parentNode.insertBefore(s,f.nextSibling);}).catch(function(){});})();
