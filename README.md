@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/img/logo-miacad.png" alt="MIACAD" height="80"></p>
+
 # MIACAD Tanıtım Sitesi
 
 Statik bir sitedir (HTML/CSS/JS, sunucu gerektirmez). TR/EN dil anahtarı sağ üstte.
