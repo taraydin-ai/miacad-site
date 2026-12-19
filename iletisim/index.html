@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İletişim — MIACAD</title>
+<meta name="description" content="MIACAD ile iletişime geçin: soru, öneri ve hata bildirimleri.">
+<link rel="icon" href="/assets/img/MIACAD.ico" type="image/x-icon">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.contact-wrap{max-width:640px;margin:0 auto}
+.contact-card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
+.contact-card label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.contact-card input,.contact-card textarea,.contact-card select{width:100%;background:var(--bg-soft);border:1px solid var(--border);border-radius:10px;color:var(--text);font:inherit;font-size:15px;padding:11px 13px;margin-bottom:18px}
+.contact-card input:focus,.contact-card textarea:focus,.contact-card select:focus{outline:none;border-color:var(--accent)}
+.contact-card textarea{min-height:160px;resize:vertical}
+.contact-note{font-size:13px;color:var(--text-dim);margin-top:14px}
+.form-msg{margin-top:16px;padding:12px 14px;border-radius:10px;font-size:14px}
+.form-msg.ok{background:rgba(46,160,67,.15);border:1px solid rgba(46,160,67,.5)}
+.form-msg.err{background:rgba(248,81,73,.12);border:1px solid rgba(248,81,73,.5)}
+.hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap topbar">
+    <a href="/" class="brand" style="text-decoration:none"><img src="/assets/img/logo-miacad.png" alt="MIACAD" style="height:36px;width:auto;border-radius:8px;display:block"></a>
+    <nav class="links" id="mainNav">
+      <a href="/#features" class="i18n"><span class="lang-tr">Özellikler</span><span class="lang-en" hidden>Features</span></a>
+      <a href="/#videos" class="i18n"><span class="lang-tr">Videolar</span><span class="lang-en" hidden>Videos</span></a>
+      <a href="/#download" class="i18n"><span class="lang-tr">İndir</span><span class="lang-en" hidden>Download</span></a>
+      <a href="/iletisim/" class="i18n" style="color:var(--text)"><span class="lang-tr">İletişim</span><span class="lang-en" hidden>Contact</span></a>
+    </nav>
+    <div class="topbar-actions">
+      <div class="lang-toggle">
+        <button data-lang="tr">TR</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap contact-wrap">
+    <h1 class="i18n" style="margin:0 0 8px"><span class="lang-tr">İletişim</span><span class="lang-en" hidden>Contact</span></h1>
+    <p class="i18n" style="color:var(--text-dim);margin:0 0 26px">
+      <span class="lang-tr">Soru, öneri ya da hata bildirimi için bize yazın. Mesajınızı okuyup e-posta ile dönüş yaparız.</span>
+      <span class="lang-en" hidden>Write to us with questions, suggestions or bug reports. We read every message and reply by email.</span>
+    </p>
+
+    <form class="contact-card" id="contactForm" action="https://formspree.io/f/xbgyzrrr" method="POST">
+      <label for="name" class="i18n"><span class="lang-tr">Adınız</span><span class="lang-en" hidden>Your name</span></label>
+      <input id="name" name="name" type="text" required maxlength="100">
+
+      <label for="email" class="i18n"><span class="lang-tr">E-posta adresiniz</span><span class="lang-en" hidden>Your email</span></label>
+      <input id="email" name="email" type="email" required maxlength="150">
+
+      <label for="topic" class="i18n"><span class="lang-tr">Konu</span><span class="lang-en" hidden>Topic</span></label>
+      <select id="topic" name="topic">
+        <option value="Soru / Question">Soru / Question</option>
+        <option value="Hata bildirimi / Bug report">Hata bildirimi / Bug report</option>
+        <option value="Öneri / Suggestion">Öneri / Suggestion</option>
+        <option value="Diğer / Other">Diğer / Other</option>
+      </select>
+
+      <label for="message" class="i18n"><span class="lang-tr">Mesajınız</span><span class="lang-en" hidden>Your message</span></label>
+      <textarea id="message" name="message" required maxlength="5000"></textarea>
+
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="_subject" value="MIACAD sitesinden yeni mesaj">
+
+      <button type="submit" class="btn btn-primary i18n" id="sendBtn"><span class="lang-tr">Gönder</span><span class="lang-en" hidden>Send</span></button>
+
+      <div id="formMsg" class="form-msg i18n" hidden></div>
+
+      <p class="contact-note i18n">
+        <span class="lang-tr">Bilgileriniz yalnızca size cevap vermek için kullanılır ve kimseyle paylaşılmaz.</span>
+        <span class="lang-en" hidden>Your details are only used to reply to you and are never shared.</span>
+      </p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="text-align:center;padding-top:28px"><img src="/assets/img/logo-miacad.png" alt="MIACAD" style="height:56px;width:auto"></div>
+  <div class="wrap foot-row">
+    <div>© 2026 MIACAD. <span class="i18n"><span class="lang-tr">Tüm hakları saklıdır.</span><span class="lang-en" hidden>All rights reserved.</span></span></div>
+    <div class="foot-links">
+      <a href="https://aydinsharp.itch.io/miacad" target="_blank" rel="noopener">itch.io</a>
+      <a href="https://www.youtube.com/@MIACAD-h9q" target="_blank" rel="noopener">YouTube</a>
+      <a href="/" class="i18n"><span class="lang-tr">Ana sayfa</span><span class="lang-en" hidden>Home</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'), m=document.getElementById('formMsg'), b=document.getElementById('sendBtn');
+  function show(ok){
+    m.className='form-msg i18n '+(ok?'ok':'err');
+    m.innerHTML=ok
+      ? '<span class="lang-tr">Teşekkürler! Mesajınız gönderildi.</span><span class="lang-en">Thank you! Your message has been sent.</span>'
+      : '<span class="lang-tr">Mesaj gönderilemedi. Lütfen biraz sonra tekrar deneyin.</span><span class="lang-en">The message could not be sent. Please try again later.</span>';
+    var tr=document.documentElement.lang==='tr';
+    m.querySelector('.lang-tr').hidden=!tr; m.querySelector('.lang-en').hidden=tr;
+    m.hidden=false;
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); b.disabled=true;
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ show(r.ok); if(r.ok) f.reset(); })
+      .catch(function(){ show(false); })
+      .finally(function(){ b.disabled=false; });
+  });
+})();
+</script>
+</body>
+</html>
