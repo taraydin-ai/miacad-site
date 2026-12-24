@@ -209,3 +209,9 @@ section[id]{scroll-margin-top:60px}
 .hero-shot.hero-4 img{height:100%;min-height:0;aspect-ratio:auto;object-fit:fill}
 .hero-shot.hero-4 img:nth-child(odd){width:calc(100% + 1px);max-width:none}
 .hero-shot.hero-4 img:nth-child(-n+2){height:calc(100% + 1px)}
+
+/* iki ana resim yan yana, aynı yükseklikte */
+.hero-pair{grid-column:1 / -1;display:grid;grid-template-columns:1457fr 1255fr;gap:20px;align-items:start}
+.hero-pair .hero-shot{grid-column:auto;min-width:0}
+.hero-shot.hero-robot img{aspect-ratio:16/9}
+@media (max-width:760px){.hero-pair{grid-template-columns:1fr}}
