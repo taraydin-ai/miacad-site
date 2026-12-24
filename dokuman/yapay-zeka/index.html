@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapay zekâ köprüsü (MCP) — MIACAD</title>
+<meta name="description" content="MIACAD asistan köprüsü: MCP destekleyen yapay zekâ uygulamasını MIACAD'e bağlama, araçlar ve sınırlar.">
+<link rel="canonical" href="https://miacad.net/dokuman/yapay-zeka/">
+<link rel="icon" href="/assets/img/MIACAD.ico" type="image/x-icon">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/dokuman/dokuman.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap topbar">
+    <a href="/" class="brand" style="text-decoration:none"><img src="/assets/img/logo-miacad.png" alt="MIACAD" style="height:36px;width:auto;border-radius:8px;display:block"></a>
+    <nav class="links" id="mainNav">
+      <a href="/#features" class="i18n"><span class="lang-tr">Özellikler</span><span class="lang-en" hidden>Features</span></a>
+      <a href="/dokuman/" class="i18n" style="color:var(--text)"><span class="lang-tr">Dokümanlar</span><span class="lang-en" hidden>Docs</span></a>
+      <a href="/#videos" class="i18n"><span class="lang-tr">Videolar</span><span class="lang-en" hidden>Videos</span></a>
+      <a href="/#download" class="i18n"><span class="lang-tr">İndir</span><span class="lang-en" hidden>Download</span></a>
+      <a href="/iletisim/" class="i18n"><span class="lang-tr">İletişim</span><span class="lang-en" hidden>Contact</span></a>
+    </nav>
+    <div class="topbar-actions">
+      <div class="lang-toggle">
+        <button data-lang="tr">TR</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap doc">
+  <aside class="doc-side"><details class="toc" open><summary><span class="i18n"><span class="lang-tr">Bu sayfada</span><span class="lang-en" hidden>On this page</span></span></summary><ul><li><a href="#nedir" class="i18n"><span class="lang-tr">Ne işe yarar?</span><span class="lang-en" hidden>What it does</span></a></li><li><a href="#baglanti" class="i18n"><span class="lang-tr">Bağlantıyı kurun</span><span class="lang-en" hidden>Connect your assistant</span></a></li><li><a href="#yapabildikleri" class="i18n"><span class="lang-tr">Asistan neler yapabilir?</span><span class="lang-en" hidden>What the assistant can do</span></a></li><li><a href="#ajan-paketi" class="i18n"><span class="lang-tr">Ajan paketi</span><span class="lang-en" hidden>Agent pack</span></a></li><li><a href="#guvenlik" class="i18n"><span class="lang-tr">Güvenlik ve sınırlar</span><span class="lang-en" hidden>Safety and limits</span></a></li><li><a href="#baglanamiyor" class="i18n"><span class="lang-tr">Asistan bağlanamıyorsa</span><span class="lang-en" hidden>If the assistant cannot connect</span></a></li></ul></details></aside>
+  <main class="doc-main">
+    <p class="crumb"><a href="/dokuman/"><span class="i18n"><span class="lang-tr">Dokümanlar</span><span class="lang-en" hidden>Docs</span></span></a></p>
+    <h1 class="i18n"><span class="lang-tr">Yapay zekâ köprüsü (MCP)</span><span class="lang-en" hidden>AI bridge (MCP)</span></h1>
+    <p class="i18n doc-lead"><span class="lang-tr">Kullandığınız yapay zekâ asistanını MIACAD'e bağlayın ve yazarak çizdirin.</span><span class="lang-en" hidden>Connect your AI assistant to MIACAD and draw by describing what you need.</span></p>
+<section class="doc-sec" id="nedir">
+<h2 class="i18n"><span class="lang-tr">Ne işe yarar?</span><span class="lang-en" hidden>What it does</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><p>Asistan köprüsü, MCP destekleyen bir yapay zekâ uygulamasını açık olan MIACAD'inize bağlar. İstediğiniz parçayı yazıyla anlatırsınız, asistan onu MIACAD'de çizer. Sonuç normal bir modeldir: ağaçta görünür, düzenlenebilir ve geri alınabilir.</p>
+<p>MIACAD içine API anahtarı girmezsiniz. Yapay zekâ uygulamasını ve hesabını siz seçersiniz.</p></div><div class="lang-en" lang="en" hidden><p>The assistant bridge connects an AI app that supports MCP to your open MIACAD. You describe the part you want, and the assistant draws it in MIACAD. The result is a normal model: it appears in the tree, and you can edit or undo it.</p>
+<p>You do not enter an API key in MIACAD. You choose the AI app and the account yourself.</p></div></div>
+</section>
+<section class="doc-sec" id="baglanti">
+<h2 class="i18n"><span class="lang-tr">Bağlantıyı kurun</span><span class="lang-en" hidden>Connect your assistant</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><ol>
+<li>MIACAD'de <strong>Tercihler &gt; Yapay zekâ asistanı</strong> sekmesini açın.</li>
+<li><strong>Asistan köprüsü (MCP)</strong> ayarını <strong>Açık</strong> yapın.</li>
+<li><strong>Asistan ayarını kopyala</strong> düğmesine basın.</li>
+<li>Kopyalanan metni yapay zekâ uygulamanızın MCP ayarlarına yapıştırın.</li>
+<li>Uygulamayı yeniden başlatın. MIACAD açık kalsın.</li>
+</ol>
+<p>Kopyalanan ayar buna benzer. Düğme, programın sizdeki gerçek yolunu yazar:</p>
+<pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;miacad&quot;: {
+      &quot;command&quot;: &quot;C:\\Program Files\\MIACAD\\MIACAD.exe&quot;,
+      &quot;args&quot;: [&quot;--mcp&quot;]
+    }
+  }
+}
+</code></pre>
+<h3>Deneyin</h3>
+<p>Asistana şunu yazın: <em>"MIACAD'de 100 × 60 × 10 mm bir plaka çiz. Köşelere kenarlardan 10 mm içeride 8 mm çapında dört delik aç."</em></p></div><div class="lang-en" lang="en" hidden><ol>
+<li>In MIACAD, open <strong>Preferences &gt; AI assistant</strong>.</li>
+<li>Set <strong>Assistant bridge (MCP)</strong> to <strong>On</strong>.</li>
+<li>Press <strong>Copy assistant setting</strong>.</li>
+<li>Paste the text into the MCP settings of your AI app.</li>
+<li>Restart the app. Keep MIACAD open.</li>
+</ol>
+<p>The copied setting looks like this. The button writes the real path on your computer:</p>
+<pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;miacad&quot;: {
+      &quot;command&quot;: &quot;C:\\Program Files\\MIACAD\\MIACAD.exe&quot;,
+      &quot;args&quot;: [&quot;--mcp&quot;]
+    }
+  }
+}
+</code></pre>
+<h3>Try it</h3>
+<p>Tell the assistant: <em>"Draw a 100 × 60 × 10 mm plate in MIACAD. Add four 8 mm holes at the corners, 10 mm in from the edges."</em></p></div></div>
+</section>
+<section class="doc-sec" id="yapabildikleri">
+<h2 class="i18n"><span class="lang-tr">Asistan neler yapabilir?</span><span class="lang-en" hidden>What the assistant can do</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><div class="tbl"><table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>Araçlar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parça çizme ve değiştirme</td>
+<td><code>run_recipe</code>, <code>validate_recipe</code>, <code>edit_model</code>, <code>edit_sketch</code>, <code>template</code>, <code>undo</code></td>
+</tr>
+<tr>
+<td>Modeli inceleme</td>
+<td><code>get_model</code>, <code>measure</code>, <code>mass</code>, <code>check_dimensions</code>, <code>dfm_check</code>, <code>screenshot</code>, <code>view</code></td>
+</tr>
+<tr>
+<td>Montaj ve mekanizma</td>
+<td><code>get_assembly</code>, <code>edit_assembly</code></td>
+</tr>
+<tr>
+<td>Teknik resim</td>
+<td><code>make_drawing</code>, <code>get_drawing</code>, <code>edit_drawing</code></td>
+</tr>
+<tr>
+<td>CAM</td>
+<td><code>cam_plan</code>, <code>cam_generate</code>, <code>cam_simulate</code></td>
+</tr>
+<tr>
+<td>Dışa aktarma ve bilgi</td>
+<td><code>export</code>, <code>read_card</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Asistan bir seferde en çok 200 adımlık bir tarif çizer. Adımlardan biri olmazsa hiçbiri uygulanmaz. Başarılı bir tarif tek <strong>Geri al</strong> ile silinir.</p></div><div class="lang-en" lang="en" hidden><div class="tbl"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Tools</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draw and change parts</td>
+<td><code>run_recipe</code>, <code>validate_recipe</code>, <code>edit_model</code>, <code>edit_sketch</code>, <code>template</code>, <code>undo</code></td>
+</tr>
+<tr>
+<td>Inspect the model</td>
+<td><code>get_model</code>, <code>measure</code>, <code>mass</code>, <code>check_dimensions</code>, <code>dfm_check</code>, <code>screenshot</code>, <code>view</code></td>
+</tr>
+<tr>
+<td>Assemblies and mechanisms</td>
+<td><code>get_assembly</code>, <code>edit_assembly</code></td>
+</tr>
+<tr>
+<td>Drawings</td>
+<td><code>make_drawing</code>, <code>get_drawing</code>, <code>edit_drawing</code></td>
+</tr>
+<tr>
+<td>CAM</td>
+<td><code>cam_plan</code>, <code>cam_generate</code>, <code>cam_simulate</code></td>
+</tr>
+<tr>
+<td>Export and reference</td>
+<td><code>export</code>, <code>read_card</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The assistant can draw a recipe of up to 200 steps at a time. If one step fails, none of them is applied. A successful recipe is removed with a single <strong>Undo</strong>.</p></div></div>
+</section>
+<section class="doc-sec" id="ajan-paketi">
+<h2 class="i18n"><span class="lang-tr">Ajan paketi</span><span class="lang-en" hidden>Agent pack</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><p>Ajan paketi, asistana MIACAD'i makine mühendisi gibi kullanmayı anlatan hazır yönergelerdir. Aynı sekmedeki <strong>Ajan paketini kur</strong> düğmesi onu <code>Belgeler\MIACAD\Ajan</code> klasörüne kurar.</p>
+<ul>
+<li><strong>Görevler:</strong> şartname çıkarma, modelleme, ölçü doğrulama, üretilebilirlik, teknik resim, teknik resimden parça, CAM ve teknik resimden G-code.</li>
+<li><strong>Bilgi kartları:</strong> CNC tasarım kuralları, malzemeler, metrik diş, tolerans ve geçme, yüzey ve genel tolerans.</li>
+</ul></div><div class="lang-en" lang="en" hidden><p>The agent pack is a set of ready instructions that teach the assistant to use MIACAD like a mechanical engineer. <strong>Install agent pack</strong> on the same tab puts it in <code>Documents\MIACAD\Ajan</code>.</p>
+<ul>
+<li><strong>Roles:</strong> specification, modelling, dimension check, manufacturability, drawings, part from a drawing, CAM and G-code from a drawing.</li>
+<li><strong>Reference cards:</strong> CNC design rules, materials, metric threads, tolerances and fits, surface and general tolerances.</li>
+</ul></div></div>
+</section>
+<section class="doc-sec" id="guvenlik">
+<h2 class="i18n"><span class="lang-tr">Güvenlik ve sınırlar</span><span class="lang-en" hidden>Safety and limits</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><ul>
+<li>Köprüye yalnız aynı bilgisayardaki programlar bağlanır. Bağlantı anahtarı MIACAD her açıldığında değişir.</li>
+<li>Asistan G-code dosyası yazabilir ama tezgâha <strong>gönderemez</strong>. Göndermek her zaman sizin işinizdir.</li>
+<li>Dışa aktarılan dosyalar ayrı bir klasöre yazılır ve var olan dosyaların üzerine yazılmaz.</li>
+<li>Asistan kendi açık dosyalarınızı kaydetmez. Beğendiğiniz sonucu <strong>Ctrl+S</strong> ile siz kaydedin. Montaj içinde bir parçayı düzenlemesini isterseniz o parçanın dosyası hemen güncellenir; geri alabilirsiniz.</li>
+<li>Modelinizin bilgileri kullandığınız yapay zekâ uygulamasına gider. Gizli projelerde o uygulamanın veri koşullarını okuyun.</li>
+</ul>
+<blockquote>
+<p>Yapay zekâ hata yapabilir. Üretimden önce ölçüleri, toleransları ve G-code'u kendiniz kontrol edin.</p>
+</blockquote></div><div class="lang-en" lang="en" hidden><ul>
+<li>Only programs on the same computer can connect to the bridge. The connection key changes each time MIACAD starts.</li>
+<li>The assistant can write a G-code file but <strong>cannot send it</strong> to the machine. Sending is always up to you.</li>
+<li>Exported files go to a separate folder and never overwrite existing files.</li>
+<li>The assistant does not save your own open files. Save a result you like with <strong>Ctrl+S</strong>. If you ask it to edit a part inside an assembly, that part file is updated at once; you can undo it.</li>
+<li>Information about your model goes to the AI app you use. For confidential projects, read that app's data terms.</li>
+</ul>
+<blockquote>
+<p>AI can make mistakes. Check dimensions, tolerances and G-code yourself before production.</p>
+</blockquote></div></div>
+</section>
+<section class="doc-sec" id="baglanamiyor">
+<h2 class="i18n"><span class="lang-tr">Asistan bağlanamıyorsa</span><span class="lang-en" hidden>If the assistant cannot connect</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><ol>
+<li>MIACAD'in açık olduğunu kontrol edin.</li>
+<li>Köprünün <strong>Açık</strong> olduğunu kontrol edin.</li>
+<li>MIACAD'i başka bir klasöre kurduysanız <strong>Asistan ayarını kopyala</strong> ile ayarı yenileyin.</li>
+<li>Yapay zekâ uygulamasını tamamen kapatıp yeniden açın.</li>
+</ol></div><div class="lang-en" lang="en" hidden><ol>
+<li>Check that MIACAD is open.</li>
+<li>Check that the bridge is set to <strong>On</strong>.</li>
+<li>If you installed MIACAD in a different folder, renew the setting with <strong>Copy assistant setting</strong>.</li>
+<li>Close the AI app completely and open it again.</li>
+</ol></div></div>
+</section>
+  </main>
+</div>
+<script>if(matchMedia('(max-width:920px)').matches)document.querySelector('.toc').open=false</script>
+
+<footer>
+  <div class="wrap" style="text-align:center;padding-top:28px"><img src="/assets/img/logo-miacad.png" alt="MIACAD" style="height:56px;width:auto"></div>
+  <div class="wrap foot-row">
+    <div>© 2026 MIACAD. <span class="i18n"><span class="lang-tr">Tüm hakları saklıdır.</span><span class="lang-en" hidden>All rights reserved.</span></span></div>
+    <div class="foot-links">
+      <a href="/dokuman/" class="i18n"><span class="lang-tr">Dokümanlar</span><span class="lang-en" hidden>Docs</span></a>
+      <a href="https://aydinsharp.itch.io/miacad" target="_blank" rel="noopener">itch.io</a>
+      <a href="https://www.youtube.com/@MIACAD-h9q" target="_blank" rel="noopener">YouTube</a>
+      <a href="/iletisim/" class="i18n"><span class="lang-tr">İletişim</span><span class="lang-en" hidden>Contact</span></a>
+      <a href="/" class="i18n"><span class="lang-tr">Ana sayfa</span><span class="lang-en" hidden>Home</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e5c976cd4409492da2c232a6583f9210"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

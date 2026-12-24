@@ -1,0 +1,50 @@
+/* Doküman sayfaları */
+.dhome{padding-top:72px;padding-bottom:72px;text-align:center}
+.doc-lead{color:var(--text-dim);font-size:18px;max-width:62ch;margin:0 0 26px}
+.dhome .doc-lead{margin-left:auto;margin-right:auto}
+.dcards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;text-align:left}
+.dcard{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--panel);text-decoration:none;transition:border-color .15s,transform .15s}
+.dcard:hover{border-color:#4a5670;transform:translateY(-3px)}
+.dcard-top{display:flex;align-items:center;justify-content:center;height:190px}
+.dcard-top svg{width:88px;height:88px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.dcard-top.k{background:linear-gradient(135deg,#2f6fe8,#5aa0ff)}
+.dcard-top.y{background:linear-gradient(135deg,#5b3fd6,#a07bff)}
+.dcard-top.s{background:linear-gradient(135deg,#d9661a,#ffae57)}
+.dcard-body{padding:20px 22px 24px;color:var(--text-dim);font-size:15px}
+.dcard-body strong{display:block;color:var(--text);font-size:19px;margin-bottom:6px}
+
+.doc{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;padding-top:44px;padding-bottom:40px}
+.doc-side{align-self:start;position:sticky;top:86px;max-height:calc(100vh - 106px);overflow:auto}
+.toc summary{font-weight:700;font-size:14px;cursor:pointer;margin-bottom:10px}
+.toc ul{list-style:none;margin:0;padding:0;border-left:1px solid var(--border)}
+.toc a{display:block;padding:5px 0 5px 14px;font-size:14px;color:var(--text-dim);text-decoration:none}
+.toc a:hover{color:var(--text)}
+.doc-main{max-width:780px;min-width:0}
+.doc-main h1{font-size:40px;margin-bottom:12px}
+.crumb{margin:0 0 8px;font-size:14px;color:var(--text-dim)}
+.doc-sec{padding:34px 0 10px;border-top:1px solid var(--border);margin-top:26px;scroll-margin-top:70px}
+.doc-sec h2{font-size:27px;margin:0 0 14px;line-height:1.25}
+.doc-sec h3{font-size:18.5px;margin:30px 0 8px}
+.doc-sec p,.doc-sec li{font-size:16px;line-height:1.65}
+.doc-sec li{margin:5px 0}
+.doc-sec ul,.doc-sec ol{padding-left:24px}
+.doc-sec a{color:#8db4ff}
+.doc-sec figure{margin:20px 0}
+.doc-sec figure img{display:block;max-width:100%;max-height:620px;height:auto;border:1px solid var(--border);border-radius:10px}
+.doc-sec code{background:var(--bg-soft);border:1px solid var(--border);border-radius:5px;padding:1px 6px;font-size:.88em;overflow-wrap:anywhere}
+.doc-sec pre{background:var(--bg-soft);border:1px solid var(--border);border-radius:10px;padding:16px;overflow-x:auto}
+.doc-sec pre code{background:none;border:0;padding:0;font-size:14px;overflow-wrap:normal}
+.doc-sec blockquote{margin:20px 0;padding:4px 18px;border:1px solid rgba(255,154,61,.45);background:rgba(255,154,61,.08);border-radius:10px}
+.tbl{overflow-x:auto;margin:18px 0}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--border)}
+.tbl th{color:var(--text-dim);font-weight:600;font-size:13.5px}
+@media (max-width:920px){
+  .doc{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:26px}
+  .doc-side{position:static;max-height:none;border:1px solid var(--border);border-radius:12px;padding:12px 16px;background:var(--panel)}
+  .toc summary{margin:0}.toc[open] summary{margin-bottom:10px}
+  .dcards{grid-template-columns:1fr}
+  .dcard-top{height:140px}
+}
+@media (max-width:620px){.doc-main h1{font-size:32px}.dhome{padding-top:44px}}
+@media (prefers-reduced-motion:reduce){.dcard{transition:none}.dcard:hover{transform:none}}

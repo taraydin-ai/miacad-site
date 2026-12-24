@@ -215,3 +215,5 @@ section[id]{scroll-margin-top:60px}
 .hero-pair .hero-shot{grid-column:auto;min-width:0}
 .hero-shot.hero-robot img{aspect-ratio:16/9}
 @media (max-width:760px){.hero-pair{grid-template-columns:1fr}}
+
+@media (min-width:921px) and (max-width:1020px){nav.links{gap:13px;font-size:13px}}
