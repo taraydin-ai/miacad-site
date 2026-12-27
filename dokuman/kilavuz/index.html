@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kullanım kılavuzu — MIACAD</title>
-<meta name="description" content="MIACAD kullanım kılavuzu: kurulum, ilk parça, Sketch, katı, yüzey, sac, montaj, teknik resim, CAM ve analizler.">
+<meta name="description" content="MIACAD kullanım kılavuzu: kurulum, ilk parça, Sketch, katı, yüzey, sac, montaj, kablaj, teknik resim, CAM, analizler ve kalıp.">
 <link rel="canonical" href="https://miacad.net/dokuman/kilavuz/">
 <link rel="icon" href="/assets/img/MIACAD.ico" type="image/x-icon">
 <link rel="stylesheet" href="/styles.css">
@@ -32,19 +32,20 @@
 </header>
 
 <div class="wrap doc">
-  <aside class="doc-side"><details class="toc" open><summary><span class="i18n"><span class="lang-tr">Bu sayfada</span><span class="lang-en" hidden>On this page</span></span></summary><ul><li><a href="#kurulum" class="i18n"><span class="lang-tr">Kurulum ve ilk açılış</span><span class="lang-en" hidden>Install and first launch</span></a></li><li><a href="#arayuz" class="i18n"><span class="lang-tr">Arayüz ve fare</span><span class="lang-en" hidden>Interface and mouse</span></a></li><li><a href="#ilk-parca" class="i18n"><span class="lang-tr">İlk parçanızı çizin</span><span class="lang-en" hidden>Draw your first part</span></a></li><li><a href="#sablonlar" class="i18n"><span class="lang-tr">Şablonlar ve sihirbaz</span><span class="lang-en" hidden>Templates and wizard</span></a></li><li><a href="#sketch" class="i18n"><span class="lang-tr">Sketch çizimi</span><span class="lang-en" hidden>Sketching</span></a></li><li><a href="#kati" class="i18n"><span class="lang-tr">Katı modelleme</span><span class="lang-en" hidden>Solid modelling</span></a></li><li><a href="#yuzey" class="i18n"><span class="lang-tr">Yüzey modelleme</span><span class="lang-en" hidden>Surface modelling</span></a></li><li><a href="#sac" class="i18n"><span class="lang-tr">Sac metal</span><span class="lang-en" hidden>Sheet metal</span></a></li><li><a href="#montaj" class="i18n"><span class="lang-tr">Montaj</span><span class="lang-en" hidden>Assembly</span></a></li><li><a href="#dmu" class="i18n"><span class="lang-tr">Mekanizma simülasyonu (DMU)</span><span class="lang-en" hidden>Mechanism simulation (DMU)</span></a></li><li><a href="#teknik-resim" class="i18n"><span class="lang-tr">Teknik resim</span><span class="lang-en" hidden>Drawings</span></a></li><li><a href="#cam" class="i18n"><span class="lang-tr">CAM ve G-code</span><span class="lang-en" hidden>CAM and G-code</span></a></li><li><a href="#analiz" class="i18n"><span class="lang-tr">Analizler</span><span class="lang-en" hidden>Analyses</span></a></li><li><a href="#formatlar" class="i18n"><span class="lang-tr">Dosya alma ve verme</span><span class="lang-en" hidden>Import and export</span></a></li><li><a href="#tercihler" class="i18n"><span class="lang-tr">Tercihler</span><span class="lang-en" hidden>Preferences</span></a></li><li><a href="#kisayollar" class="i18n"><span class="lang-tr">Klavye kısayolları</span><span class="lang-en" hidden>Keyboard shortcuts</span></a></li><li><a href="#sorun" class="i18n"><span class="lang-tr">Sorun giderme</span><span class="lang-en" hidden>Troubleshooting</span></a></li></ul></details></aside>
+  <aside class="doc-side"><details class="toc" open><summary><span class="i18n"><span class="lang-tr">Bu sayfada</span><span class="lang-en" hidden>On this page</span></span></summary><ul><li><a href="#kurulum" class="i18n"><span class="lang-tr">Kurulum ve ilk açılış</span><span class="lang-en" hidden>Install and first launch</span></a></li><li><a href="#arayuz" class="i18n"><span class="lang-tr">Arayüz ve fare</span><span class="lang-en" hidden>Interface and mouse</span></a></li><li><a href="#ilk-parca" class="i18n"><span class="lang-tr">İlk parçanızı çizin</span><span class="lang-en" hidden>Draw your first part</span></a></li><li><a href="#sablonlar" class="i18n"><span class="lang-tr">Şablonlar ve sihirbaz</span><span class="lang-en" hidden>Templates and wizard</span></a></li><li><a href="#sketch" class="i18n"><span class="lang-tr">Sketch çizimi</span><span class="lang-en" hidden>Sketching</span></a></li><li><a href="#kati" class="i18n"><span class="lang-tr">Katı modelleme</span><span class="lang-en" hidden>Solid modelling</span></a></li><li><a href="#yuzey" class="i18n"><span class="lang-tr">Yüzey modelleme</span><span class="lang-en" hidden>Surface modelling</span></a></li><li><a href="#sac" class="i18n"><span class="lang-tr">Sac metal</span><span class="lang-en" hidden>Sheet metal</span></a></li><li><a href="#montaj" class="i18n"><span class="lang-tr">Montaj</span><span class="lang-en" hidden>Assembly</span></a></li><li><a href="#kablaj" class="i18n"><span class="lang-tr">Kablaj</span><span class="lang-en" hidden>Wiring harness</span></a></li><li><a href="#dmu" class="i18n"><span class="lang-tr">Mekanizma simülasyonu (DMU)</span><span class="lang-en" hidden>Mechanism simulation (DMU)</span></a></li><li><a href="#teknik-resim" class="i18n"><span class="lang-tr">Teknik resim</span><span class="lang-en" hidden>Drawings</span></a></li><li><a href="#cam" class="i18n"><span class="lang-tr">CAM ve G-code</span><span class="lang-en" hidden>CAM and G-code</span></a></li><li><a href="#analiz" class="i18n"><span class="lang-tr">Analizler</span><span class="lang-en" hidden>Analyses</span></a></li><li><a href="#kalip" class="i18n"><span class="lang-tr">Kalıp tasarımı</span><span class="lang-en" hidden>Mold design</span></a></li><li><a href="#derin-cekme" class="i18n"><span class="lang-tr">Derin çekme</span><span class="lang-en" hidden>Deep drawing</span></a></li><li><a href="#progresif-kalip" class="i18n"><span class="lang-tr">Progresif kalıp</span><span class="lang-en" hidden>Progressive die</span></a></li><li><a href="#formatlar" class="i18n"><span class="lang-tr">Dosya alma ve verme</span><span class="lang-en" hidden>Import and export</span></a></li><li><a href="#tercihler" class="i18n"><span class="lang-tr">Tercihler</span><span class="lang-en" hidden>Preferences</span></a></li><li><a href="#kisayollar" class="i18n"><span class="lang-tr">Klavye kısayolları</span><span class="lang-en" hidden>Keyboard shortcuts</span></a></li><li><a href="#sorun" class="i18n"><span class="lang-tr">Sorun giderme</span><span class="lang-en" hidden>Troubleshooting</span></a></li></ul></details></aside>
   <main class="doc-main">
     <p class="crumb"><a href="/dokuman/"><span class="i18n"><span class="lang-tr">Dokümanlar</span><span class="lang-en" hidden>Docs</span></span></a></p>
     <h1 class="i18n"><span class="lang-tr">Kullanım kılavuzu</span><span class="lang-en" hidden>User manual</span></h1>
-    <p class="i18n doc-lead"><span class="lang-tr">Kurulumdan tezgâha kadar MIACAD. Bu kılavuz 1.0.163 sürümünü anlatır; ekranınız eski bir sürümde biraz farklı görünebilir.</span><span class="lang-en" hidden>MIACAD from installation to the machine. This manual describes version 1.0.163; an older version may look slightly different.</span></p>
+    <p class="i18n doc-lead"><span class="lang-tr">Kurulumdan tezgâha kadar MIACAD. Bu kılavuz 1.0.209 sürümünü anlatır; ekranınız eski bir sürümde biraz farklı görünebilir.</span><span class="lang-en" hidden>MIACAD from installation to the machine. This manual describes version 1.0.209; an older version may look slightly different.</span></p>
 <section class="doc-sec" id="kurulum">
 <h2 class="i18n"><span class="lang-tr">Kurulum ve ilk açılış</span><span class="lang-en" hidden>Install and first launch</span></h2>
-<div class="i18n"><div class="lang-tr" lang="tr"><p>MIACAD ücretsizdir. Windows 10 ya da 11 (64 bit) gerekir.</p>
+<div class="i18n"><div class="lang-tr" lang="tr"><p>MIACAD ücretsizdir. Kablaj, Derin çekme ve Progresif kalıp modülleri ticari olmayan kullanım için ücretsizdir. Bu üç modülün ticari kullanımı için izin almanız gerekiyor: <a href="/iletisim/">iletişim</a>. Windows 10 ya da 11 (64 bit) gerekir.</p>
 <ol>
 <li>MIACAD'i <a href="https://apps.microsoft.com/detail/9MW4BHC1B6D8?referrer=appbadge" target="_blank" rel="noopener">Microsoft Store</a> ya da <a href="https://aydinsharp.itch.io/miacad" target="_blank" rel="noopener">itch.io</a> üzerinden indirin.</li>
 <li>itch.io sürümünde kurulum programını çalıştırın ve adımları izleyin.</li>
 <li>MIACAD'i açın. Dili <strong>Tercihler &gt; Genel &gt; Dil</strong> bölümünden değiştirebilirsiniz; yeni dil bir sonraki açılışta geçerli olur.</li>
 </ol>
+<p>Açılış ekranındaki kartlarla yeni parça, montaj ya da teknik resim başlatın; altında son açtığınız dosyalar durur.</p>
 <p>Pencere boş kalırsa ya da program açılmazsa <a href="#sorun">sorun giderme</a> bölümüne bakın.</p>
 <div class="tbl"><table>
 <thead>
@@ -68,12 +69,13 @@
 </tr>
 </tbody>
 </table></div>
-<p>Kurulumdan sonra bu dosyaları Windows'ta çift tıklayarak açabilirsiniz. MIACAD zaten açıksa dosya aynı pencerede yeni bir kart olarak gelir.</p></div><div class="lang-en" lang="en" hidden><p>MIACAD is free. You need Windows 10 or 11 (64-bit).</p>
+<p>Kurulumdan sonra bu dosyaları Windows'ta çift tıklayarak açabilirsiniz. MIACAD zaten açıksa dosya aynı pencerede yeni bir kart olarak gelir.</p></div><div class="lang-en" lang="en" hidden><p>MIACAD is free. The Wiring harness, Deep drawing and Progressive die modules are free for non-commercial use. You need permission for commercial use of these three modules: <a href="/iletisim/">contact</a>. You need Windows 10 or 11 (64-bit).</p>
 <ol>
 <li>Download MIACAD from the <a href="https://apps.microsoft.com/detail/9MW4BHC1B6D8?referrer=appbadge" target="_blank" rel="noopener">Microsoft Store</a> or <a href="https://aydinsharp.itch.io/miacad" target="_blank" rel="noopener">itch.io</a>.</li>
 <li>For the itch.io version, run the installer and follow its steps.</li>
 <li>Open MIACAD. You can change the language in <strong>Preferences &gt; General &gt; Language</strong>; it takes effect the next time you start the program.</li>
 </ol>
+<p>Use the cards on the start screen to begin a new part, assembly or drawing. Your recent files are listed below them.</p>
 <p>If the window stays empty or the program does not start, see <a href="#sorun">troubleshooting</a>.</p>
 <div class="tbl"><table>
 <thead>
@@ -139,6 +141,7 @@
 <h3>Seçim yapma</h3>
 <ul>
 <li>Bir komut seçim istediğinde kenarı, yüzü, noktayı ya da Sketch'i ekranda tıklayın. Çoğu seçimi model ağacından da yapabilirsiniz.</li>
+<li>Komut açık değilken parçada ya da montajda fareyle pencere çizerek birden çok öğeyi seçebilir, <strong>Space</strong> ile gizleyebilirsiniz.</li>
 <li>Soldan sağa çizilen seçim penceresi yalnız tamamı içinde kalanları, sağdan sola çizilen pencere ise değdiği her şeyi seçer.</li>
 <li><strong>Tangent chain</strong> seçeneği birbirine teğet kenarları birlikte seçer.</li>
 <li>Boş yere tıklamak ya da <strong>×</strong> düğmesi seçimi temizler.</li>
@@ -180,6 +183,7 @@
 <h3>Selecting</h3>
 <ul>
 <li>When a command asks for a selection, click the edge, face, point or Sketch on the screen. You can make most selections in the model tree too.</li>
+<li>With no command open, draw a window in a part or assembly to select several items, and hide them with <strong>Space</strong>.</li>
 <li>A selection window drawn from left to right takes only what is fully inside it. Drawn from right to left, it takes everything it touches.</li>
 <li><strong>Tangent chain</strong> selects edges that are tangent to each other together.</li>
 <li>Click an empty area or the <strong>×</strong> button to clear the selection.</li>
@@ -295,6 +299,7 @@
 <li>Ölçüler boyutu, kısıtlar ise yatay, dikey, teğet, eş merkezli gibi ilişkileri sabitler.</li>
 <li>Sketch'in bütün serbestlikleri bittiğinde durum <strong>Tam kısıtlı</strong> olur.</li>
 <li><strong>Sketch Analysis</strong> açık kalan uçları bulmaya yardım eder.</li>
+<li>Sketch kapanmamışsa ya da çizgiler üst üste biniyorsa Pad ve Pocket gibi komutlar uyarır, hatalı yeri kırmızı gösterir. <strong>Sketch'e gir</strong> sizi düzeltmeye götürür.</li>
 </ul>
 <p>Alt çubuktaki <strong>Sketch'e dik bak</strong> düğmesi görünümü çizim düzlemine dik çevirir.</p></div><div class="lang-en" lang="en" hidden><p>A Sketch is the 2D drawing behind solids and surfaces. Press <strong>Sketch</strong> and click a plane or a flat face of the part. With <strong>Positioned Sketch</strong> you choose the origin and the direction yourself.</p>
 <ul>
@@ -308,6 +313,7 @@
 <li>Dimensions fix sizes. Constraints fix relations such as horizontal, vertical, tangent or concentric.</li>
 <li>When nothing in the Sketch can move any more, its status is <strong>Fully constrained</strong>.</li>
 <li><strong>Sketch Analysis</strong> helps you find open ends.</li>
+<li>If the Sketch is not closed or lines overlap, commands such as Pad and Pocket warn you, show the problem in red and offer to take you into the Sketch.</li>
 </ul>
 <p><strong>Normal to Sketch</strong> in the bottom bar turns the view square to the drawing plane.</p></div></div>
 </section>
@@ -324,8 +330,8 @@
 <tbody>
 <tr>
 <td>Malzeme ekleme</td>
-<td>Pad, Revolution, Rib</td>
-<td>Profili uzatır, döndürür ya da bir yol boyunca taşır</td>
+<td>Pad, Revolution, Rib, Stiffener</td>
+<td>Profili uzatır, döndürür, bir yol boyunca taşır ya da destek kaburgası yapar</td>
 </tr>
 <tr>
 <td>Malzeme çıkarma</td>
@@ -359,7 +365,10 @@
 <li>Sketch'te birkaç ayrı profil varsa MIACAD hangisini kullanacağını sorar.</li>
 <li>Yeni gövde için <strong>New MiaBody</strong> kullanın. Gövdeleri Boolean komutlarıyla birleştirebilir, birbirinden çıkarabilir ya da kesişimlerini alabilirsiniz.</li>
 <li><strong>Malzeme</strong> seçince kütle hesabı o malzemenin yoğunluğunu kullanır.</li>
-</ul></div><div class="lang-en" lang="en" hidden><div class="tbl"><table>
+<li>Unsurun sırasını değiştirmek için ağaçta sürükleyin. Model yeni sırayla kurulamazsa eski sıra geri gelir.</li>
+</ul>
+<h3>Parametreler ve boy tablosu</h3>
+<p>Üst çubuktaki <strong>Parametreler</strong> düğmesiyle ölçülere ad verin ve formül yazın. Bir parametre değişince ona bağlı bütün ölçüler birlikte yenilenir. Boy tablosunda aynı parçanın farklı boylarını satır satır tutabilirsiniz.</p></div><div class="lang-en" lang="en" hidden><div class="tbl"><table>
 <thead>
 <tr>
 <th>Group</th>
@@ -370,8 +379,8 @@
 <tbody>
 <tr>
 <td>Add material</td>
-<td>Pad, Revolution, Rib</td>
-<td>Extrude a profile, revolve it or move it along a path</td>
+<td>Pad, Revolution, Rib, Stiffener</td>
+<td>Extrude a profile, revolve it, move it along a path or make a support rib</td>
 </tr>
 <tr>
 <td>Remove material</td>
@@ -405,7 +414,10 @@
 <li>If a Sketch holds several separate profiles, MIACAD asks which one to use.</li>
 <li>Use <strong>New MiaBody</strong> for a new body. The Boolean commands unite, subtract or intersect bodies.</li>
 <li>When you set a <strong>Material</strong>, the mass calculation uses its density.</li>
-</ul></div></div>
+<li>Drag a feature in the tree to change its order. If the model cannot be built in the new order, the old order comes back.</li>
+</ul>
+<h3>Parameters and size table</h3>
+<p>Use <strong>Parameters</strong> in the top bar to name dimensions and write formulas. When a parameter changes, every dimension linked to it is updated together. The size table keeps different sizes of the same part, one per row.</p></div></div>
 </section>
 <section class="doc-sec" id="yuzey">
 <h2 class="i18n"><span class="lang-tr">Yüzey modelleme</span><span class="lang-en" hidden>Surface modelling</span></h2>
@@ -416,7 +428,8 @@
 <li><strong>Sac panel işleri:</strong> Heming, Perimeter Flange ve Surface Emboss.</li>
 <li><strong>Taşıma ve kopyalama:</strong> yüzeyleri, eğrileri ve noktaları noktadan noktaya, koordinatla ya da ayna ile taşıyabilirsiniz.</li>
 </ul>
-<p><strong>Multi-sections</strong> komutunda her kesit ve kılavuz için komşu yüzeye <strong>Nokta</strong>, <strong>Teğet</strong> ya da <strong>Eğrilik</strong> sürekliliği seçilir. Hesap bitince pencere, komşu yüzeyle aradaki en büyük açıyı yazar.</p>
+<p><strong>Multi-sections</strong> komutunda her kesit ve kılavuz, <strong>Fill</strong> komutunda her sınır için komşu yüzeye <strong>Nokta</strong>, <strong>Teğet</strong> ya da <strong>Eğrilik</strong> sürekliliği seçilir. Hesap bitince pencere, komşu yüzeyle aradaki en büyük açıyı yazar.</p>
+<p><strong>Join</strong>, açık kalan kenarları ve çatallanan yerleri kırmızı okla gösterir.</p>
 <p>Yüzey bittiğinde <strong>ThickSurface</strong> ile kalınlık verebilir ya da kapalı bir yüzeyi <strong>Close Surface</strong> ile katıya çevirebilirsiniz.</p></div><div class="lang-en" lang="en" hidden><ul>
 <li><strong>Create surfaces:</strong> Sweep, Multi-sections, Blend, Fill and Offset.</li>
 <li><strong>Create curves:</strong> Spline, Helix, Projection, Intersection, Parallel Curve, Combine and Boundary.</li>
@@ -424,7 +437,8 @@
 <li><strong>Panel work:</strong> Heming, Perimeter Flange and Surface Emboss.</li>
 <li><strong>Move and copy:</strong> move surfaces, curves and points from point to point, by coordinate or with a mirror.</li>
 </ul>
-<p>In <strong>Multi-sections</strong>, each section and guide can meet its neighbouring surface with <strong>Point</strong>, <strong>Tangent</strong> or <strong>Curvature</strong> continuity. After the calculation, the window shows the largest angle to the neighbouring surface.</p>
+<p>In <strong>Multi-sections</strong> each section and guide, and in <strong>Fill</strong> each boundary, can meet its neighbouring surface with <strong>Point</strong>, <strong>Tangent</strong> or <strong>Curvature</strong> continuity. After the calculation, the window shows the largest angle to the neighbouring surface.</p>
+<p><strong>Join</strong> marks open edges and forks with red arrows.</p>
 <p>When the surface is ready, give it a thickness with <strong>ThickSurface</strong>, or turn a closed surface into a solid with <strong>Close Surface</strong>.</p></div></div>
 </section>
 <section class="doc-sec" id="sac">
@@ -463,6 +477,7 @@
 <li><strong>BOM</strong> parça listesini CSV olarak verir.</li>
 <li><strong>Multi-Instantiation</strong> bir parçayı çoğaltır.</li>
 <li><strong>Assembly Hole</strong> birden çok parçayı birlikte deler.</li>
+<li><strong>Tolerans zinciri</strong> iki yüz arasındaki boşluğun parça toleranslarıyla ne kadar değişeceğini en kötü durum ve istatistikle hesaplar. Yalnız tek yönde çalışır, eğikliği hesaba katmaz.</li>
 <li>Bir parçaya sağ tıklayıp <strong>Ürün ağacında bul</strong> ile ağaçtaki yerine gidebilirsiniz.</li>
 </ul></div><div class="lang-en" lang="en" hidden><ol>
 <li>Start an assembly with <strong>New Assembly</strong> and choose its folder. The parts must be in this folder or its subfolders.</li>
@@ -478,8 +493,35 @@
 <li><strong>BOM</strong> writes the parts list as CSV.</li>
 <li><strong>Multi-Instantiation</strong> repeats a part.</li>
 <li><strong>Assembly Hole</strong> drills several parts together.</li>
+<li><strong>Tolerance chain</strong> calculates how much the gap between two faces can vary with the part tolerances, as worst case and statistically. It works in one direction and does not include tilt.</li>
 <li>Right-click a part and choose <strong>Find in the product tree</strong> to jump to its place in the product tree.</li>
 </ul></div></div>
+</section>
+<section class="doc-sec" id="kablaj">
+<h2 class="i18n"><span class="lang-tr">Kablaj</span><span class="lang-en" hidden>Wiring harness</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><p>Kablaj, montajda soketler arasındaki kablo demetini çizer. Düğmesi montajın analiz grubunda, <strong>Tolerans zinciri</strong>nin yanındadır.</p>
+<ol>
+<li>İki ucun soketlerini seçin. Kütüphanede 102 hazır soket vardır; kendi soketlerinizi de ekleyebilirsiniz.</li>
+<li>Kabloları ve kesitlerini girin. Demet çapı bunlardan hesaplanır.</li>
+<li>Yolu noktalarla kendiniz verin ya da <strong>En kısa</strong> veya <strong>Yüzeylere yakın</strong> ile programa buldurun.</li>
+<li>Gerekirse dal ekleyin ve kablonun sarkmasını açın.</li>
+<li>1:1 düz açılım resmini alın. Büyük resimler parçalı olarak yazdırılabilir.</li>
+</ol>
+<p>Program kablonun parçalara çarptığı ve fazla büküldüğü yerleri gösterir, her kablonun boyunu verir. Hazır soketlerin bir bölümünün ölçüsü temsilîdir; üretimden önce üreticinin ölçüsüne bakın.</p>
+<blockquote>
+<p>Bu modül ticari olmayan kullanım için ücretsizdir. Ticari kullanım için izin almanız gerekiyor: <a href="/iletisim/">iletişim</a>.</p>
+</blockquote></div><div class="lang-en" lang="en" hidden><p>Wiring harness draws the cable bundle between connectors in an assembly. Its button is in the analysis group of the assembly, next to <strong>Tolerance chain</strong>.</p>
+<ol>
+<li>Choose the connectors at both ends. The library has 102 ready connectors, and you can add your own.</li>
+<li>Enter the wires and their cross-sections. The bundle diameter is calculated from them.</li>
+<li>Set the path with points yourself, or let MIACAD find it, either the shortest way or close to surfaces.</li>
+<li>Add branches and turn on sag if you need them.</li>
+<li>Create the 1:1 flat drawing. Large drawings can be printed in tiles.</li>
+</ol>
+<p>MIACAD shows where the cable hits a part or bends too tightly and gives the length of each wire. The sizes of some library connectors are only representative, so check the manufacturer's data before production.</p>
+<blockquote>
+<p>This module is free for non-commercial use. You need permission for commercial use: <a href="/iletisim/">contact</a>.</p>
+</blockquote></div></div>
 </section>
 <section class="doc-sec" id="dmu">
 <h2 class="i18n"><span class="lang-tr">Mekanizma simülasyonu (DMU)</span><span class="lang-en" hidden>Mechanism simulation (DMU)</span></h2>
@@ -514,18 +556,20 @@
 <div class="i18n"><div class="lang-tr" lang="tr"><ol>
 <li>Parçayı ya da montajı kaydedin ve <strong>Yeni Drafting</strong> düğmesine basın.</li>
 <li>Kâğıt boyutunu ve ölçeği seçin, görünüşleri yerleştirin.</li>
-<li>Gerekirse kesit ve detay görünüşü ekleyin.</li>
-<li>Ölçüleri, toleransları, notları ve montajda parça numarası balonlarını ekleyin.</li>
+<li>Gerekirse kesit, detay ve kırık görünüş ekleyin.</li>
+<li>Ölçüleri, geometrik toleransları, kaynak sembollerini, delik tablosunu, notları ve montajda parça numarası balonlarını ekleyin.</li>
 <li><strong>PDF</strong>, <strong>DXF</strong> ya da <strong>SVG</strong> olarak dışa aktarın.</li>
 </ol>
-<p>Bir dosyada birden çok sayfa olabilir. PDF ve yazdırma bütün sayfaları kapsar. Model değiştiğinde resmi <strong>Güncelle</strong> ile yenileyin.</p></div><div class="lang-en" lang="en" hidden><ol>
+<p>Bir dosyada birden çok sayfa olabilir. PDF ve yazdırma bütün sayfaları kapsar. Bir görünüşü sağ tıklayarak ya da sayfa sekmesine bırakarak başka sayfaya taşıyabilirsiniz.</p>
+<p>Model değiştiğinde resmi <strong>Güncelle</strong> ile yenileyin. Ölçüler kenarlara bağlıdır ve yeni değeri alır. Bağlı olduğu kenar kaybolan ölçü pembe görünür; onu yeniden verin.</p></div><div class="lang-en" lang="en" hidden><ol>
 <li>Save the part or assembly and press <strong>New Drafting</strong>.</li>
 <li>Choose the paper size and scale, and place the views.</li>
-<li>Add section and detail views where you need them.</li>
-<li>Add dimensions, tolerances, notes and, for assemblies, part number balloons.</li>
+<li>Add section, detail and broken views where you need them.</li>
+<li>Add dimensions, geometric tolerances, weld symbols, a hole table, notes and, for assemblies, part number balloons.</li>
 <li>Export as <strong>PDF</strong>, <strong>DXF</strong> or <strong>SVG</strong>.</li>
 </ol>
-<p>A file can hold several sheets. PDF and printing include all of them. When the model changes, refresh the drawing with <strong>Update</strong>.</p></div></div>
+<p>A file can hold several sheets. PDF and printing include all of them. To move a view to another sheet, right-click it or drop it on the sheet tab.</p>
+<p>When the model changes, refresh the drawing with <strong>Update</strong>. Dimensions are linked to edges and take the new value. A dimension whose edge has disappeared turns pink; add it again.</p></div></div>
 </section>
 <section class="doc-sec" id="cam">
 <h2 class="i18n"><span class="lang-tr">CAM ve G-code</span><span class="lang-en" hidden>CAM and G-code</span></h2>
@@ -566,6 +610,10 @@
 <blockquote>
 <p>Bu hesap ön değerlendirme içindir. Doğrusal elastik davranış varsayar; burkulmayı, parçalar arası kaymayı, cıvata ön yükünü ve kaynakları hesaba katmaz. Güvenliği ilgilendiren parçalarda bir uzmana danışın.</p>
 </blockquote>
+<h3>Titreşim</h3>
+<p>CAE penceresinde <strong>Titreşim</strong> kipini seçin. Program doğal frekansları ve her birinin hareketli biçimini gösterir. Motor devrini yazarsanız rezonansa yakın frekanslar için uyarır. Titreşimin genliği ve sönüm hesaplanmaz.</p>
+<h3>Tasarım optimizasyonu</h3>
+<p>Mesnet, yük ve malzemeyi CAE penceresinde tanımlayın, sonra değişebilecek ölçüleri ve sınırlarını seçin. Program ölçüleri dener ve en iyilerini tabloda gösterir. Birine tıklayınca parça o ölçülere geçer; tek <strong>Geri al</strong> eski hâline döndürür.</p>
 <h3>Yüzey kalitesi ve ötekiler</h3>
 <ul>
 <li><strong>Yüzey kalitesi</strong> zebra şeritleri ve eğrilik renkleriyle yüzeylerin birbirine nasıl bağlandığını gösterir.</li>
@@ -585,6 +633,10 @@
 <blockquote>
 <p>Use this calculation for a first evaluation only. It assumes linear elastic behaviour and leaves out buckling, sliding between parts, bolt preload and welds. Ask an expert about safety-related parts.</p>
 </blockquote>
+<h3>Vibration</h3>
+<p>Choose the <strong>Vibration</strong> mode in the CAE window. MIACAD shows the natural frequencies and an animated shape for each one. Enter a motor speed to be warned about frequencies close to resonance. Amplitude and damping are not calculated.</p>
+<h3>Design optimization</h3>
+<p>Set the supports, loads and material in the CAE window, then choose the dimensions that may change and their limits. MIACAD tries them and lists the best results. Click one and the part takes those sizes; a single <strong>Undo</strong> brings the old part back.</p>
 <h3>Surface quality and more</h3>
 <ul>
 <li><strong>Surface quality</strong> uses zebra stripes and curvature colours to show how surfaces join.</li>
@@ -592,6 +644,102 @@
 <li><strong>Measure</strong> gives distance, radius and diameter. Mass and centre of gravity are in the top bar too.</li>
 <li><strong>Machinability check</strong> reviews the part for 3-axis CNC.</li>
 </ul></div></div>
+</section>
+<section class="doc-sec" id="kalip">
+<h2 class="i18n"><span class="lang-tr">Kalıp tasarımı</span><span class="lang-en" hidden>Mold design</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><p>Plastik parçadan dişi ve erkek kalıbı çıkarır. Düğmesi üst çubukta, optimizasyonun yanındadır.</p>
+<ol>
+<li>Kalıbın açılma yönünü, malzemeyi ve çekme payını girin.</li>
+<li>Program yüzleri dişi, erkek ve ters açılı olarak ayırır. Yanlış olanı tıklayıp düzeltin.</li>
+<li>Ters açılı yerler için maça ekleyin.</li>
+<li>Kalıbı oluşturun ve STEP olarak dışa aktarın.</li>
+</ol>
+<p>Karışık parçalarda ayırma yüzeyi kendiliğinden bulunamayabilir; o zaman yüzeyleri elle seçmeniz gerekir. Yolluk, itici, soğutma ve kalıp seti çizilmez. Parça değişirse kalıbı yeniden oluşturun.</p></div><div class="lang-en" lang="en" hidden><p>Creates the cavity and core of a mold from a plastic part. Its button is in the top bar, next to optimization.</p>
+<ol>
+<li>Set the opening direction, the material and the shrinkage.</li>
+<li>MIACAD sorts the faces into cavity, core and undercut. Click a face to correct it.</li>
+<li>Add side cores for the undercut areas.</li>
+<li>Build the mold and export it as STEP.</li>
+</ol>
+<p>On complex parts the parting surface may not be found automatically, and you choose the faces by hand. Runners, ejectors, cooling and the mold base are not drawn. If the part changes, build the mold again.</p></div></div>
+</section>
+<section class="doc-sec" id="derin-cekme">
+<h2 class="i18n"><span class="lang-tr">Derin çekme</span><span class="lang-en" hidden>Deep drawing</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><figure><img alt="Derin çekme simülasyonu: kapı iç panelinde yırtılma riski" src="/assets/img/derin-cekme.jpg" loading="lazy"></figure>
+<p>Sac parçanın çekilirken nerede incelip yırtılabileceğini gösterir ve kalıbın yüzeylerini çıkarır. Düğmesi üst çubuktadır.</p>
+<ol>
+<li>Malzemeyi, sürtünmeyi (kuru, yağlı ya da poliüretan film) ve pot çemberini seçin, <strong>Hesapla</strong>'ya basın.</li>
+<li>Sac açılımına, incelmeye ve yırtılma riskine bakın. Risk <strong>1</strong> olunca sac yırtılma sınırındadır.</li>
+<li>Gerekirse süzdürme kilidi ve boşaltma deliği ekleyin.</li>
+<li>Adım adım simülasyonu çalıştırın. Zımba yolunu kaydırıcıyla izleyin, geri yaylanmaya bakın.</li>
+<li><strong>Kalıp yüzeyi önerileri</strong> düz ve kavisli çember gibi seçenekleri dener ve karşılaştırır.</li>
+<li>Kalıbı modele ekleyin: dişi, erkek ve pot çemberi yüzey ya da dolu blok olarak gelir.</li>
+</ol>
+<figure><img alt="Derin çekme kalıbının dişi ve erkek blokları" src="/assets/img/kalip-bloklari.jpg" loading="lazy"></figure>
+<blockquote>
+<p>Sonuçlar hesaptır, gerçek baskıyla karşılaştırılmadı. Kalıbı yapmadan önce bir kalıpçıya danışın.</p>
+</blockquote>
+<blockquote>
+<p>Bu modül ticari olmayan kullanım için ücretsizdir. Ticari kullanım için izin almanız gerekiyor: <a href="/iletisim/">iletişim</a>.</p>
+</blockquote></div><div class="lang-en" lang="en" hidden><figure><img alt="Deep drawing simulation: tearing risk on a door inner panel" src="/assets/img/derin-cekme.jpg" loading="lazy"></figure>
+<p>Shows where a sheet part may thin or tear while it is drawn, and creates the die surfaces. Its button is in the top bar.</p>
+<ol>
+<li>Choose the material, the friction (dry, oiled or polyurethane film) and the blank holder, then calculate.</li>
+<li>Check the blank shape, the thinning and the tearing risk. At a risk of <strong>1</strong> the sheet is at its tearing limit.</li>
+<li>Add draw beads and relief holes if you need them.</li>
+<li>Run the step-by-step simulation. Follow the punch travel with the slider and check the springback.</li>
+<li>The die surface suggestions try and compare options such as a flat or a curved blank holder.</li>
+<li>Add the die to the model: die, punch and blank holder come as surfaces or as solid blocks.</li>
+</ol>
+<figure><img alt="Die and punch blocks of a deep drawing die" src="/assets/img/kalip-bloklari.jpg" loading="lazy"></figure>
+<blockquote>
+<p>The results are calculated and have not been compared with a real press. Ask a die maker before you make the die.</p>
+</blockquote>
+<blockquote>
+<p>This module is free for non-commercial use. You need permission for commercial use: <a href="/iletisim/">contact</a>.</p>
+</blockquote></div></div>
+</section>
+<section class="doc-sec" id="progresif-kalip">
+<h2 class="i18n"><span class="lang-tr">Progresif kalıp</span><span class="lang-en" hidden>Progressive die</span></h2>
+<div class="i18n"><div class="lang-tr" lang="tr"><figure><img alt="Progresif kalıp: zımbalar, matris, bant ve pimler" src="/assets/img/progresif-kalip.jpg" loading="lazy"></figure>
+<p>Bir banttan her vuruşta bir parça çıkaran kalıbı planlar. Düğmesi üst çubukta, <strong>Derin çekme</strong>nin yanındadır.</p>
+<ol>
+<li>Parçayı ve bantta düz kalacak yüzü seçin, malzemeyi girin.</li>
+<li>Düz açılımı kontrol edin.</li>
+<li>Yerleşimlerden birini seçin. Yüzdeler malzeme kullanımını gösterir.</li>
+<li>İstasyon planına bakın. Sırayı değiştirebilir, boş istasyon ekleyebilirsiniz.</li>
+<li><strong>Modele ekle</strong>'ye basın. Zımbalar, matris plakası, bükme lokmaları, bant, pilot ve yükseltme pimleri ayrı gövdeler olarak gelir.</li>
+</ol>
+<ul>
+<li><strong>Pilot:</strong> <strong>Otomatik</strong>, parçadaki uygun deliği kullanır. <strong>Ayrı delik</strong>, pilot deliğini taşıyıcıya açar.</li>
+<li><strong>Yenileme:</strong> parça değişince ağaçta <strong>Progresif kalıp</strong> satırına çift tıklayıp kalıbı yenileyin. 1.0.209 öncesinde eklenen kalıplara bant ve pimler de böyle gelir.</li>
+<li><strong>Dışa aktarma:</strong> bant DXF, kalıp STEP olarak alınır; teknik resmi de çıkarılabilir.</li>
+</ul>
+<blockquote>
+<p>Kuvvetler ve ölçüler yaklaşıktır, geri yaylanma hesaplanmaz. Pim yayları, vidalar ve sıyırıcı plaka çizilmez. Yükseltme pimlerinin yeri öneridir. Planı kalıpçıya kontrol ettirin.</p>
+</blockquote>
+<blockquote>
+<p>Bu modül ticari olmayan kullanım için ücretsizdir. Ticari kullanım için izin almanız gerekiyor: <a href="/iletisim/">iletişim</a>.</p>
+</blockquote></div><div class="lang-en" lang="en" hidden><figure><img alt="Progressive die: punches, die plate, strip and pins" src="/assets/img/progresif-kalip.jpg" loading="lazy"></figure>
+<p>Plans a die that makes one part from a strip with every stroke. Its button is in the top bar, next to <strong>Deep drawing</strong>.</p>
+<ol>
+<li>Choose the part and the face that stays flat in the strip, and set the material.</li>
+<li>Check the flat shape.</li>
+<li>Pick one of the layouts. The percentages show material use.</li>
+<li>Review the station plan. You can change the order and add idle stations.</li>
+<li>Press <strong>Add to model</strong>. Punches, die plate, bending inserts, strip, pilot pins and lifter pins come as separate bodies.</li>
+</ol>
+<ul>
+<li><strong>Pilot:</strong> the automatic setting uses a suitable hole in the part. The separate hole setting puts the pilot hole in the carrier.</li>
+<li><strong>Refreshing:</strong> when the part changes, double-click the <strong>Progressive die</strong> row in the tree and refresh the die. Dies added before 1.0.209 get their strip and pins the same way.</li>
+<li><strong>Export:</strong> the strip exports as DXF and the die as STEP; you can also make a drawing.</li>
+</ul>
+<blockquote>
+<p>Forces and sizes are approximate, and springback is not calculated. Pin springs, screws and the stripper plate are not drawn. Lifter pin positions are suggestions. Have a die maker check the plan.</p>
+</blockquote>
+<blockquote>
+<p>This module is free for non-commercial use. You need permission for commercial use: <a href="/iletisim/">contact</a>.</p>
+</blockquote></div></div>
 </section>
 <section class="doc-sec" id="formatlar">
 <h2 class="i18n"><span class="lang-tr">Dosya alma ve verme</span><span class="lang-en" hidden>Import and export</span></h2>
@@ -606,8 +754,8 @@
 <tbody>
 <tr>
 <td>Parça</td>
-<td>STEP, STL, 3MF, F3D, DXF, DWG, Gerber, resim (JPG, PNG, BMP)</td>
-<td>STEP, STL, NC</td>
+<td>STEP, IGES, STL, 3MF, F3D, DXF, DWG, Gerber, resim (JPG, PNG, BMP)</td>
+<td>STEP, IGES, STL, NC</td>
 </tr>
 <tr>
 <td>Montaj</td>
@@ -622,6 +770,7 @@
 </tbody>
 </table></div>
 <ul>
+<li>200 MB'a kadar <code>.mia</code> dosyaları açılır.</li>
 <li>Resmi bir düzleme yerleştirip Sketch'te üzerinden çizebilirsiniz.</li>
 <li>Ölçüler dosyalara her zaman milimetre olarak yazılır. Ekranda inç görmek için <strong>Tercihler &gt; Genel &gt; Birim</strong> ayarını değiştirin.</li>
 </ul></div><div class="lang-en" lang="en" hidden><div class="tbl"><table>
@@ -635,8 +784,8 @@
 <tbody>
 <tr>
 <td>Part</td>
-<td>STEP, STL, 3MF, F3D, DXF, DWG, Gerber, image (JPG, PNG, BMP)</td>
-<td>STEP, STL, NC</td>
+<td>STEP, IGES, STL, 3MF, F3D, DXF, DWG, Gerber, image (JPG, PNG, BMP)</td>
+<td>STEP, IGES, STL, NC</td>
 </tr>
 <tr>
 <td>Assembly</td>
@@ -651,6 +800,7 @@
 </tbody>
 </table></div>
 <ul>
+<li><code>.mia</code> files up to 200 MB open.</li>
 <li>You can place an image on a plane and trace it in a Sketch.</li>
 <li>Files are always written in millimetres. To see inches on the screen, change <strong>Preferences &gt; General &gt; Units</strong>.</li>
 </ul></div></div>
@@ -667,7 +817,7 @@
 <tbody>
 <tr>
 <td>Genel</td>
-<td>Dil, birim, güncellemeler, varsayılana dönme</td>
+<td>Dil, birim, otomatik yedek süresi, güncellemeler, varsayılana dönme</td>
 </tr>
 <tr>
 <td>Görünüm</td>
@@ -700,7 +850,7 @@
 <tbody>
 <tr>
 <td>General</td>
-<td>Language, units, updates, reset to defaults</td>
+<td>Language, units, automatic backup interval, updates, reset to defaults</td>
 </tr>
 <tr>
 <td>Display</td>
@@ -847,6 +997,10 @@
 <p>Teknik resim kayıtlı bir dosyaya bağlanır. Önce parçayı ya da montajı kaydedin.</p>
 <h3>Montaja parça eklenmiyor</h3>
 <p>Parça dosyasını montajın klasörüne ya da bir alt klasörüne taşıyın.</p>
+<h3>Program beklenmedik biçimde kapandı</h3>
+<p>MIACAD'i yeniden açın; otomatik yedek varsa program çalışmanızı kurtarmayı önerir. Yedek aralığını <strong>Tercihler &gt; Genel</strong> bölümünden değiştirebilirsiniz.</p>
+<h3>Kablaj, Derin çekme ya da Progresif kalıp düğmesi pasif</h3>
+<p>Bu modüller ilk açılışta kullanım koşulunu sorar. Koşulu kabul etmezseniz modül kapalı kalır. Ticari kullanım için <a href="/iletisim/">izin almanız gerekiyor</a>.</p>
 <h3>Hata bildirme</h3>
 <p><a href="/iletisim/">İletişim</a> sayfasından bize yazın. MIACAD sürümünü, ne yaptığınızı ve ekranda çıkan mesajı ekleyin. Günlük dosyası şuradadır: <code>%LOCALAPPDATA%\CNC_Sender\logs\cnc_sender.log</code></p></div><div class="lang-en" lang="en" hidden><h3>The program does not start or the window is empty</h3>
 <p>Update Windows and check that Microsoft's <strong>Edge WebView2 Runtime</strong> is installed. MIACAD also uses the .NET Framework in Windows.</p>
@@ -858,6 +1012,10 @@
 <p>A drawing is linked to a saved file. Save the part or assembly first.</p>
 <h3>A part cannot be added to the assembly</h3>
 <p>Move the part file into the folder of the assembly or one of its subfolders.</p>
+<h3>The program closed unexpectedly</h3>
+<p>Open MIACAD again. If there is an automatic backup, it offers to recover your work. You can change the backup interval in <strong>Preferences &gt; General</strong>.</p>
+<h3>Wiring harness, Deep drawing or Progressive die is inactive</h3>
+<p>These modules show their terms of use the first time you open them. If you do not accept, the module stays off. <a href="/iletisim/">You need permission</a> for commercial use.</p>
 <h3>Reporting a problem</h3>
 <p>Write to us on the <a href="/iletisim/">contact</a> page. Include your MIACAD version, what you were doing and the message on the screen. The log file is at <code>%LOCALAPPDATA%\CNC_Sender\logs\cnc_sender.log</code></p></div></div>
 </section>

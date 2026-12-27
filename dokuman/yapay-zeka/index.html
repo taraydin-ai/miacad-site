@@ -95,7 +95,7 @@
 <tbody>
 <tr>
 <td>Parça çizme ve değiştirme</td>
-<td><code>run_recipe</code>, <code>validate_recipe</code>, <code>edit_model</code>, <code>edit_sketch</code>, <code>template</code>, <code>undo</code></td>
+<td><code>run_recipe</code>, <code>validate_recipe</code>, <code>edit_model</code>, <code>edit_sketch</code>, <code>template</code>, <code>parameters</code>, <code>undo</code></td>
 </tr>
 <tr>
 <td>Modeli inceleme</td>
@@ -114,6 +114,26 @@
 <td><code>cam_plan</code>, <code>cam_generate</code>, <code>cam_simulate</code></td>
 </tr>
 <tr>
+<td>Analizler</td>
+<td><code>analyze_stress</code>, <code>analyze_vibration</code>, <code>undercut_check</code>, <code>assembly_statics</code></td>
+</tr>
+<tr>
+<td>Kablaj</td>
+<td><code>harness_read</code>, <code>harness_edit</code>, <code>harness_drawing</code></td>
+</tr>
+<tr>
+<td>Derin çekme</td>
+<td><code>form_analyze</code>, <code>form_blank</code></td>
+</tr>
+<tr>
+<td>Progresif kalıp</td>
+<td><code>strip_plan</code>, <code>strip_edit</code>, <code>strip_export</code></td>
+</tr>
+<tr>
+<td>Dosyalar ve seçim</td>
+<td><code>open_file</code>, <code>list_files</code>, <code>save_file</code>, <code>get_selection</code></td>
+</tr>
+<tr>
 <td>Dışa aktarma ve bilgi</td>
 <td><code>export</code>, <code>read_card</code></td>
 </tr>
@@ -129,7 +149,7 @@
 <tbody>
 <tr>
 <td>Draw and change parts</td>
-<td><code>run_recipe</code>, <code>validate_recipe</code>, <code>edit_model</code>, <code>edit_sketch</code>, <code>template</code>, <code>undo</code></td>
+<td><code>run_recipe</code>, <code>validate_recipe</code>, <code>edit_model</code>, <code>edit_sketch</code>, <code>template</code>, <code>parameters</code>, <code>undo</code></td>
 </tr>
 <tr>
 <td>Inspect the model</td>
@@ -146,6 +166,26 @@
 <tr>
 <td>CAM</td>
 <td><code>cam_plan</code>, <code>cam_generate</code>, <code>cam_simulate</code></td>
+</tr>
+<tr>
+<td>Analyses</td>
+<td><code>analyze_stress</code>, <code>analyze_vibration</code>, <code>undercut_check</code>, <code>assembly_statics</code></td>
+</tr>
+<tr>
+<td>Wiring harness</td>
+<td><code>harness_read</code>, <code>harness_edit</code>, <code>harness_drawing</code></td>
+</tr>
+<tr>
+<td>Deep drawing</td>
+<td><code>form_analyze</code>, <code>form_blank</code></td>
+</tr>
+<tr>
+<td>Progressive die</td>
+<td><code>strip_plan</code>, <code>strip_edit</code>, <code>strip_export</code></td>
+</tr>
+<tr>
+<td>Files and selection</td>
+<td><code>open_file</code>, <code>list_files</code>, <code>save_file</code>, <code>get_selection</code></td>
 </tr>
 <tr>
 <td>Export and reference</td>
@@ -173,7 +213,8 @@
 <li>Köprüye yalnız aynı bilgisayardaki programlar bağlanır. Bağlantı anahtarı MIACAD her açıldığında değişir.</li>
 <li>Asistan G-code dosyası yazabilir ama tezgâha <strong>gönderemez</strong>. Göndermek her zaman sizin işinizdir.</li>
 <li>Dışa aktarılan dosyalar ayrı bir klasöre yazılır ve var olan dosyaların üzerine yazılmaz.</li>
-<li>Asistan kendi açık dosyalarınızı kaydetmez. Beğendiğiniz sonucu <strong>Ctrl+S</strong> ile siz kaydedin. Montaj içinde bir parçayı düzenlemesini isterseniz o parçanın dosyası hemen güncellenir; geri alabilirsiniz.</li>
+<li>Asistan sizin dosyanızın üzerine yalnız MIACAD'de çıkan soruyu onaylarsanız yazar. Beğendiğiniz sonucu <strong>Ctrl+S</strong> ile siz de kaydedebilirsiniz. Montaj içinde bir parçayı düzenlemesini isterseniz o parçanın dosyası hemen güncellenir; geri alabilirsiniz.</li>
+<li>Kablaj, Derin çekme ve Progresif kalıp araçlarını asistanla kullanırken de aynı koşul geçerlidir: ticari kullanım için <a href="/iletisim/">izin almanız gerekiyor</a>.</li>
 <li>Modelinizin bilgileri kullandığınız yapay zekâ uygulamasına gider. Gizli projelerde o uygulamanın veri koşullarını okuyun.</li>
 </ul>
 <blockquote>
@@ -182,7 +223,8 @@
 <li>Only programs on the same computer can connect to the bridge. The connection key changes each time MIACAD starts.</li>
 <li>The assistant can write a G-code file but <strong>cannot send it</strong> to the machine. Sending is always up to you.</li>
 <li>Exported files go to a separate folder and never overwrite existing files.</li>
-<li>The assistant does not save your own open files. Save a result you like with <strong>Ctrl+S</strong>. If you ask it to edit a part inside an assembly, that part file is updated at once; you can undo it.</li>
+<li>The assistant writes over your own file only if you approve the question shown in MIACAD. You can also save a result you like with <strong>Ctrl+S</strong>. If you ask it to edit a part inside an assembly, that part file is updated at once; you can undo it.</li>
+<li>The same terms apply when the assistant uses the Wiring harness, Deep drawing and Progressive die tools: <a href="/iletisim/">you need permission</a> for commercial use.</li>
 <li>Information about your model goes to the AI app you use. For confidential projects, read that app's data terms.</li>
 </ul>
 <blockquote>
