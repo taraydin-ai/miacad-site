@@ -36,7 +36,7 @@
   <main class="doc-main">
     <p class="crumb"><a href="/dokuman/"><span class="i18n"><span class="lang-tr">Dokümanlar</span><span class="lang-en" hidden>Docs</span></span></a></p>
     <h1 class="i18n"><span class="lang-tr">Kullanım kılavuzu</span><span class="lang-en" hidden>User manual</span></h1>
-    <p class="i18n doc-lead"><span class="lang-tr">Kurulumdan tezgâha kadar MIACAD. Bu kılavuz 1.0.209 sürümünü anlatır; ekranınız eski bir sürümde biraz farklı görünebilir.</span><span class="lang-en" hidden>MIACAD from installation to the machine. This manual describes version 1.0.209; an older version may look slightly different.</span></p>
+    <p class="i18n doc-lead"><span class="lang-tr">Kurulumdan tezgâha kadar MIACAD. Bu kılavuz 1.0.230 sürümünü anlatır; ekranınız eski bir sürümde biraz farklı görünebilir.</span><span class="lang-en" hidden>MIACAD from installation to the machine. This manual describes version 1.0.230; an older version may look slightly different.</span></p>
 <section class="doc-sec" id="kurulum">
 <h2 class="i18n"><span class="lang-tr">Kurulum ve ilk açılış</span><span class="lang-en" hidden>Install and first launch</span></h2>
 <div class="i18n"><div class="lang-tr" lang="tr"><p>MIACAD ücretsizdir. Kablaj, Derin çekme ve Progresif kalıp modülleri ticari olmayan kullanım için ücretsizdir. Bu üç modülün ticari kullanımı için izin almanız gerekiyor: <a href="/iletisim/">iletişim</a>. Windows 10 ya da 11 (64 bit) gerekir.</p>
@@ -108,6 +108,7 @@
 <li><strong>Üst çubuk:</strong> yeni, aç, kaydet, içe / dışa aktar, yeni teknik resim ve montaj, ölçüm, malzeme, şablonlar, sihirbaz ve tercihler.</li>
 <li><strong>Sağ çubuk:</strong> modelleme komutları. İçeriği çalıştığınız ortama göre değişir.</li>
 <li><strong>Sol taraf:</strong> model ağacı. Bir unsuru düzenlemek için çift tıklayın, öteki seçenekler için sağ tıklayın.</li>
+<li><strong>Gizleme ve silme:</strong> unsura sağ tıklayın ya da seçip <strong>Space</strong> ile gizleyin, <strong>Delete</strong> ile silin. Alt çubuktaki göz yalnız gizlenenleri gösterir; o sırada zemin siyah gri olur.</li>
 <li><strong>Alt çubuk:</strong> geri al, sığdır, hazır görünüşler, kesit görünüşü ve analizler.</li>
 <li><strong>Kartlar:</strong> açık dosyalar altta kart olarak durur. Kart adına tıklayarak geçiş yaparsınız.</li>
 </ul>
@@ -123,6 +124,10 @@
 <tr>
 <td>Orta tuşla sürükle</td>
 <td>İmlecin altındaki nokta çevresinde döndürür</td>
+</tr>
+<tr>
+<td>Komut açıkken orta tuşa bir tık</td>
+<td>Sonraki alana geçer</td>
 </tr>
 <tr>
 <td>Tekerlek</td>
@@ -150,6 +155,7 @@
 <li><strong>Top bar:</strong> new, open, save, import / export, new drawing and assembly, measure, material, templates, wizard and preferences.</li>
 <li><strong>Right bar:</strong> modelling commands. They change with the environment you are in.</li>
 <li><strong>Left side:</strong> the model tree. Double-click a feature to edit it, right-click it for more options.</li>
+<li><strong>Hiding and deleting:</strong> right-click an item, or select it and press <strong>Space</strong> to hide it or <strong>Delete</strong> to delete it. The eye in the bottom bar shows only the hidden items on a dark grey background.</li>
 <li><strong>Bottom bar:</strong> undo, fit, standard views, section view and analyses.</li>
 <li><strong>Cards:</strong> open files sit at the bottom as cards. Click a card to switch to it.</li>
 </ul>
@@ -165,6 +171,10 @@
 <tr>
 <td>Drag with the middle button</td>
 <td>Rotates around the point under the cursor</td>
+</tr>
+<tr>
+<td>One middle click in a command</td>
+<td>Moves to the next field</td>
 </tr>
 <tr>
 <td>Wheel</td>
@@ -428,7 +438,20 @@
 </ul>
 <p><strong>Multi-sections</strong> komutunda her kesit ve kılavuz, <strong>Fill</strong> komutunda her sınır için komşu yüzeye <strong>Nokta</strong>, <strong>Teğet</strong> ya da <strong>Eğrilik</strong> sürekliliği seçilir. Hesap bitince pencere, komşu yüzeyle aradaki en büyük açıyı yazar.</p>
 <p><strong>Join</strong>, açık kalan kenarları ve çatallanan yerleri kırmızı okla gösterir.</p>
-<p>Yüzey bittiğinde <strong>ThickSurface</strong> ile kalınlık verebilir ya da kapalı bir yüzeyi <strong>Close Surface</strong> ile katıya çevirebilirsiniz.</p></div><div class="lang-en" lang="en" hidden><ul>
+<p>Yüzey bittiğinde <strong>ThickSurface</strong> ile kalınlık verebilir ya da kapalı bir yüzeyi <strong>Close Surface</strong> ile katıya çevirebilirsiniz.</p>
+<h3>Parçayı onar</h3>
+<p>Başka programdan gelen gövde açık ya da bozuksa <strong>Close Surface</strong>'in yanındaki <strong>Parçayı onar</strong> düğmesini kullanın. Ağaçta gövdeye sağ tıklayınca da açılır.</p>
+<ol>
+<li>Gövdeyi seçin. Parça ağaca yüz yüz dağılmışsa bütün gövdeleri birlikte seçin.</li>
+<li>Kırmızı görünen yerlere bakın. Listede bir satıra tıklayınca o yere gidilir.</li>
+<li><strong>Onarılmış kopya oluştur</strong> düğmesine basın. Asıl gövde değişmez, gizlenir. İyileşme yoksa kopya oluşturulmaz.</li>
+</ol>
+<ul>
+<li>Eksik yüzler kendiliğinden doldurulmaz. Düz olanlar için <strong>Düz delikleri kapat</strong> kutusunu işaretleyin, eğri olanları <strong>Fill</strong> ile kapatın.</li>
+<li><strong>En büyük boşluk</strong> 0,1 mm ile gelir, en çok 1 mm olur. Büyüttükçe kenarlar o kadar oynayabilir.</li>
+<li>Asıl gövde sonradan değişirse onarılmış kopya kendini yenilemez.</li>
+<li>STL ağları bu komutla onarılmaz.</li>
+</ul></div><div class="lang-en" lang="en" hidden><ul>
 <li><strong>Create surfaces:</strong> Sweep, Multi-sections, Blend, Fill and Offset.</li>
 <li><strong>Create curves:</strong> Spline, Helix, Projection, Intersection, Parallel Curve, Combine and Boundary.</li>
 <li><strong>Edit:</strong> Join, Trim, Split, Extract and Extrapolate.</li>
@@ -437,7 +460,20 @@
 </ul>
 <p>In <strong>Multi-sections</strong> each section and guide, and in <strong>Fill</strong> each boundary, can meet its neighbouring surface with <strong>Point</strong>, <strong>Tangent</strong> or <strong>Curvature</strong> continuity. After the calculation, the window shows the largest angle to the neighbouring surface.</p>
 <p><strong>Join</strong> marks open edges and forks with red arrows.</p>
-<p>When the surface is ready, give it a thickness with <strong>ThickSurface</strong>, or turn a closed surface into a solid with <strong>Close Surface</strong>.</p></div></div>
+<p>When the surface is ready, give it a thickness with <strong>ThickSurface</strong>, or turn a closed surface into a solid with <strong>Close Surface</strong>.</p>
+<h3>Repair body</h3>
+<p>If a body from another program is open or broken, use the repair button next to <strong>Close Surface</strong>. You can also right-click the body in the tree.</p>
+<ol>
+<li>Select the body. If the part came in as separate faces, select all of its bodies together.</li>
+<li>Look at the places shown in red. Click a row in the list to go there.</li>
+<li>Create the repaired copy. The original body does not change and is hidden. If nothing improves, no copy is made.</li>
+</ol>
+<ul>
+<li>Missing faces are not filled in automatically. Tick the option to close flat holes, and close curved ones with <strong>Fill</strong>.</li>
+<li>The largest gap starts at 0.1 mm and can be up to 1 mm. The larger it is, the more edges may move.</li>
+<li>The repaired copy does not update if the original body changes later.</li>
+<li>This command does not repair STL meshes.</li>
+</ul></div></div>
 </section>
 <section class="doc-sec" id="sac">
 <h2 class="i18n"><span class="lang-tr">Sac metal</span><span class="lang-en" hidden>Sheet metal</span></h2>
@@ -474,6 +510,8 @@
 <li><strong>Explode</strong> montajı patlatılmış gösterir.</li>
 <li><strong>BOM</strong> parça listesini CSV olarak verir.</li>
 <li><strong>Multi-Instantiation</strong> bir parçayı çoğaltır.</li>
+<li>Parça gruplarını kısıt, mafsal, yay ve yükleriyle birlikte kopyalayabilir ya da aynalayabilirsiniz.</li>
+<li><strong>Kütle</strong> penceresi seçtiğiniz parçaların, alt montajın ya da bütün montajın kütlesini ve ağırlık merkezini verir.</li>
 <li><strong>Assembly Hole</strong> birden çok parçayı birlikte deler.</li>
 <li><strong>Tolerans zinciri</strong> iki yüz arasındaki boşluğun parça toleranslarıyla ne kadar değişeceğini en kötü durum ve istatistikle hesaplar. Yalnız tek yönde çalışır, eğikliği hesaba katmaz.</li>
 <li>Bir parçaya sağ tıklayıp <strong>Ürün ağacında bul</strong> ile ağaçtaki yerine gidebilirsiniz.</li>
@@ -490,6 +528,8 @@
 <li><strong>Explode</strong> shows the assembly pulled apart.</li>
 <li><strong>BOM</strong> writes the parts list as CSV.</li>
 <li><strong>Multi-Instantiation</strong> repeats a part.</li>
+<li>You can copy or mirror groups of parts with their constraints, joints, springs and loads.</li>
+<li>The mass window gives the mass and center of gravity of selected parts, a sub-assembly or the whole assembly.</li>
 <li><strong>Assembly Hole</strong> drills several parts together.</li>
 <li><strong>Tolerance chain</strong> calculates how much the gap between two faces can vary with the part tolerances, as worst case and statistically. It works in one direction and does not include tilt.</li>
 <li>Right-click a part and choose <strong>Find in the product tree</strong> to jump to its place in the product tree.</li>
@@ -503,9 +543,10 @@
 <li>Kabloları ve kesitlerini girin. Demet çapı bunlardan hesaplanır.</li>
 <li>Yolu noktalarla kendiniz verin ya da <strong>En kısa</strong> veya <strong>Yüzeylere yakın</strong> ile programa buldurun.</li>
 <li>Gerekirse dal ekleyin ve kablonun sarkmasını açın.</li>
+<li>Gerekirse kabloyu oluklu boruyla sarın ya da hareketli yere kablo zinciri ekleyin. Ölçüleri içindeki kablolardan hesaplanır.</li>
 <li>1:1 düz açılım resmini alın. Büyük resimler parçalı olarak yazdırılabilir.</li>
 </ol>
-<p>Program kablonun parçalara çarptığı ve fazla büküldüğü yerleri gösterir, her kablonun boyunu verir. Hazır soketlerin bir bölümünün ölçüsü temsilîdir; üretimden önce üreticinin ölçüsüne bakın.</p>
+<p>Mekanizma hareketliyse kablo hareket boyunca denetlenir. Program kablonun parçalara çarptığı ve fazla büküldüğü yerleri gösterir, her kablonun boyunu verir. Hazır soketlerin bir bölümünün ölçüsü temsilîdir; üretimden önce üreticinin ölçüsüne bakın.</p>
 <blockquote>
 <p>Bu modül ticari olmayan kullanım için ücretsizdir. Ticari kullanım için izin almanız gerekiyor: <a href="/iletisim/">iletişim</a>.</p>
 </blockquote></div><div class="lang-en" lang="en" hidden><p>Wiring harness draws the cable bundle between connectors in an assembly. Its button is in the analysis group of the assembly, next to <strong>Tolerance chain</strong>.</p>
@@ -514,9 +555,10 @@
 <li>Enter the wires and their cross-sections. The bundle diameter is calculated from them.</li>
 <li>Set the path with points yourself, or let MIACAD find it, either the shortest way or close to surfaces.</li>
 <li>Add branches and turn on sag if you need them.</li>
+<li>If you need to, wrap the cable in corrugated conduit or add a cable chain where it moves. Their sizes are calculated from the cables inside.</li>
 <li>Create the 1:1 flat drawing. Large drawings can be printed in tiles.</li>
 </ol>
-<p>MIACAD shows where the cable hits a part or bends too tightly and gives the length of each wire. The sizes of some library connectors are only representative, so check the manufacturer's data before production.</p>
+<p>If the mechanism moves, the cable is checked through the whole motion. MIACAD shows where the cable hits a part or bends too tightly and gives the length of each wire. The sizes of some library connectors are only representative, so check the manufacturer's data before production.</p>
 <blockquote>
 <p>This module is free for non-commercial use. You need permission for commercial use: <a href="/iletisim/">contact</a>.</p>
 </blockquote></div></div>
@@ -599,7 +641,7 @@
 <h2 class="i18n"><span class="lang-tr">Analizler</span><span class="lang-en" hidden>Analyses</span></h2>
 <div class="i18n"><div class="lang-tr" lang="tr"><h3>Ters açı</h3>
 <figure><img alt="Ters açı analizi: yüzeyler açıya göre renklendirilmiş" src="/assets/img/ters-aci-analizi.jpg" loading="lazy"></figure>
-<p>Kalıptan çıkmayı engelleyen yüzeyleri gösterir. Kalıp açılma yönünü X, Y, Z ya da seçtiğiniz bir yön olarak verin. Bir yüzeyi tıklayınca açısı yazılır.</p>
+<p>Kalıptan çıkmayı engelleyen yüzeyleri gösterir. Kalıp açılma yönünü X, Y, Z ya da modelden seçtiğiniz bir yön olarak verin; isterseniz program en iyi çıkma yönünü kendisi bulur. Bir yüzeyi tıklayınca açısı yazılır.</p>
 <h3>Dayanım (CAE)</h3>
 <figure><img alt="Dayanım analizi: gerilme dağılımı" src="/assets/img/dayanim-analizi.jpg" loading="lazy"></figure>
 <ol>
@@ -622,7 +664,7 @@
 <li><strong>Üretilebilirlik kontrolü</strong> parçayı 3 eksen CNC için denetler.</li>
 </ul></div><div class="lang-en" lang="en" hidden><h3>Undercut</h3>
 <figure><img alt="Undercut analysis: faces coloured by angle" src="/assets/img/ters-aci-analizi.jpg" loading="lazy"></figure>
-<p>Shows the faces that would keep the part from leaving a mould. Set the pull direction to X, Y, Z or a direction you choose. Click a face to read its angle.</p>
+<p>Shows the faces that would keep the part from leaving a mould. Set the pull direction to X, Y, Z or a direction you pick on the model, or let MIACAD find the best one. Click a face to read its angle.</p>
 <h3>Strength (CAE)</h3>
 <figure><img alt="Strength analysis: stress distribution" src="/assets/img/dayanim-analizi.jpg" loading="lazy"></figure>
 <ol>
@@ -771,6 +813,8 @@
 </table></div>
 <ul>
 <li>200 MB'a kadar <code>.mia</code> dosyaları açılır.</li>
+<li>Çok parçalı STEP dosyasında program, dosyayı montaj olarak açmak isteyip istemediğinizi sorar. Montajda her parça ayrı <code>.mia</code> olur.</li>
+<li>STEP dosyasından açık ya da geçersiz gövde gelirse program bunu söyler. Onarmak için <a href="#yuzey">Parçayı onar</a> komutunu kullanın.</li>
 <li>Resmi bir düzleme yerleştirip Sketch'te üzerinden çizebilirsiniz.</li>
 <li>Ölçüler dosyalara her zaman milimetre olarak yazılır. Ekranda inç görmek için <strong>Tercihler &gt; Genel &gt; Birim</strong> ayarını değiştirin.</li>
 </ul></div><div class="lang-en" lang="en" hidden><div class="tbl"><table>
@@ -801,6 +845,8 @@
 </table></div>
 <ul>
 <li><code>.mia</code> files up to 200 MB open.</li>
+<li>For a STEP file with many parts, MIACAD asks whether to open it as an assembly. Each part of the assembly becomes its own <code>.mia</code>.</li>
+<li>MIACAD tells you if a STEP file brings in an open or invalid body. To fix it, use <a href="#yuzey">Repair body</a>.</li>
 <li>You can place an image on a plane and trace it in a Sketch.</li>
 <li>Files are always written in millimetres. To see inches on the screen, change <strong>Preferences &gt; General &gt; Units</strong>.</li>
 </ul></div></div>
