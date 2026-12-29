@@ -220,7 +220,7 @@ section[id]{scroll-margin-top:60px}
 
 /* ---- Atatürk (menünün altında) ---- */
 section.ata{padding:0;background:#000;border-bottom:1px solid var(--border)}
-.ata-in{display:flex;align-items:center;justify-content:center;gap:56px}
+.ata-in{display:flex;align-items:center;justify-content:space-between;gap:56px;max-width:none;padding:0 6.5vw}
 .ata-foto{
     display:block;flex:none;width:300px;height:330px;object-fit:cover;object-position:50% 0;
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);
