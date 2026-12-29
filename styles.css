@@ -218,7 +218,7 @@ section[id]{scroll-margin-top:60px}
 
 @media (min-width:921px) and (max-width:1020px){nav.links{gap:13px;font-size:13px}}
 
-/* ---- en üst: Atatürk ---- */
+/* ---- Atatürk (menünün altında) ---- */
 section.ata{padding:0;background:#000;border-bottom:1px solid var(--border)}
 .ata-in{display:flex;align-items:center;justify-content:center;gap:56px}
 .ata-foto{
