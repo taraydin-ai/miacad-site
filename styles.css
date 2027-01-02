@@ -211,9 +211,11 @@ section[id]{scroll-margin-top:60px}
 .hero-shot.hero-4 img:nth-child(-n+2){height:calc(100% + 1px)}
 
 /* iki ana resim yan yana, aynı yükseklikte */
-.hero-pair{grid-column:1 / -1;display:grid;grid-template-columns:1457fr 1255fr;gap:20px;align-items:start}
+.hero-pair{grid-column:1 / -1;display:grid;grid-template-columns:1334fr 1255fr;gap:20px;align-items:start}
 .hero-pair .hero-shot{grid-column:auto;min-width:0}
 .hero-shot.hero-robot img{aspect-ratio:16/9}
+.hero-shot.hero-ui img{aspect-ratio:1920/1016}
+.gcard a{display:block}
 @media (max-width:760px){.hero-pair{grid-template-columns:1fr}}
 
 @media (min-width:921px) and (max-width:1020px){nav.links{gap:13px;font-size:13px}}
